@@ -1,4 +1,6 @@
 # Naive Bayes
+
+## Implementation
 The datasets are loaded in from their CSV files as a list of tuples, where each 
 tuple contains in the first element the text as a list of tokenized strings, and 
 in the second element the label.  A vocabulary is constructed by running through 
@@ -26,6 +28,12 @@ the highest probability for that sentence is returned.
 This code can be extended to other labelled text-based datasets; so long as they are
 in CSVs with a column called 'Text' for the full sentence text and 'Label' for the label, simply use `read_csv_to_tuple`
 as I do here and use the construction, training and classification methods the same way as I do for these two datasets.
+
+## Confusion Matrices
+Methods for building confusion matrices and their associated stats for recall, precision
+and accuracy are included.  Confusion matrices output dataframes with whole-number
+counts and the metrics method takes those matrices and outputs the stats as a dictionary with the labels
+as keys (as well as 'macroaverage_accuracy' as a key for that stat).
 
 ## About the Datasets
 The review dataset can be found [here](https://www.cs.cornell.edu/people/pabo/movie-review-data/) 
